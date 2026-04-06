@@ -1,0 +1,310 @@
+[
+  {
+    "slug": "mba",
+    "name": "Master of Business Administration (MBA)",
+    "degree_level": "PG",
+    "duration": "2 years",
+    "total_fees": 450000,
+    "semester_fee": 56250,
+    "registration_fee": 2500,
+    "eligibility": {
+      "min_qualification": "Bachelor's degree in any discipline",
+      "min_percentage": 50
+    },
+    "description": "Our MBA programme is designed to develop strategic leaders and business managers with expertise in modern business practices. Students gain comprehensive knowledge in finance, marketing, operations, and strategic management through a blend of theoretical frameworks and practical applications. The programme emphasizes case studies, industry projects, and interactions with leading corporate professionals.",
+    "curriculum_highlights": [
+      "Financial Management & Corporate Finance",
+      "Marketing Strategy & Digital Marketing",
+      "Business Analytics & Data-Driven Decision Making",
+      "Human Resource Management & Organizational Behavior",
+      "Operations Management & Supply Chain",
+      "Entrepreneurship & Business Plan Development"
+    ],
+    "placement_stats": {
+      "avg_package": "12.5 LPA",
+      "highest_package": "28 LPA",
+      "top_recruiters": [
+        "Deloitte",
+        "McKinsey & Company",
+        "Goldman Sachs",
+        "TCS",
+        "Microsoft"
+      ]
+    },
+    "accreditation": "NAAC A+ Accredited, AICTE Approved",
+    "specialisations": [
+      {
+        "name": "Finance",
+        "description": "Specialize in financial analysis, investment management, and corporate finance with expertise in capital markets, portfolio management, and financial risk analysis."
+      },
+      {
+        "name": "Marketing",
+        "description": "Focus on brand management, consumer behavior, and digital marketing strategies to develop expertise in modern marketing techniques and customer engagement."
+      },
+      {
+        "name": "HR Management",
+        "description": "Develop skills in talent acquisition, organizational development, and employee relations to become effective human resource leaders."
+      },
+      {
+        "name": "Operations",
+        "description": "Master operations strategy, supply chain management, and process optimization to enhance organizational efficiency and effectiveness."
+      },
+      {
+        "name": "Entrepreneurship",
+        "description": "Learn to start and scale businesses with focus on venture development, business plan creation, and startup ecosystem understanding."
+      },
+      {
+        "name": "Business Analytics",
+        "description": "Gain expertise in data analytics, statistical modeling, and business intelligence to drive data-driven decision making in organizations."
+      }
+    ]
+  },
+  {
+    "slug": "mca",
+    "name": "Master of Computer Applications (MCA)",
+    "degree_level": "PG",
+    "duration": "2 years",
+    "total_fees": 380000,
+    "semester_fee": 47500,
+    "registration_fee": 2500,
+    "eligibility": {
+      "min_qualification": "Bachelor's degree in any discipline",
+      "min_percentage": 50
+    },
+    "description": "The MCA programme offers advanced training in computer applications, software development, and emerging technologies. Students acquire strong technical foundations alongside practical experience through industry projects and internships. The curriculum is regularly updated to align with current industry trends and emerging technologies.",
+    "curriculum_highlights": [
+      "Advanced Data Structures & Algorithms",
+      "Database Management Systems & SQL",
+      "Object-Oriented Programming & Design Patterns",
+      "Web Development & Cloud Technologies",
+      "Software Engineering & Project Management",
+      "Machine Learning & Artificial Intelligence"
+    ],
+    "placement_stats": {
+      "avg_package": "10.2 LPA",
+      "highest_package": "24 LPA",
+      "top_recruiters": [
+        "Google",
+        "Amazon",
+        "Infosys",
+        "Wipro",
+        "HCL Technologies"
+      ]
+    },
+    "accreditation": "NAAC A Accredited, AICTE Approved",
+    "specialisations": [
+      {
+        "name": "AI & Machine Learning",
+        "description": "Master artificial intelligence, machine learning algorithms, deep learning, and natural language processing for intelligent system development."
+      },
+      {
+        "name": "Cloud Computing",
+        "description": "Specialize in cloud architecture, deployment models, and services across AWS, Azure, and Google Cloud for scalable application development."
+      },
+      {
+        "name": "Cybersecurity",
+        "description": "Develop expertise in network security, ethical hacking, cryptography, and information security to protect organizational digital assets."
+      },
+      {
+        "name": "Data Science",
+        "description": "Focus on data analysis, big data technologies, predictive modeling, and business intelligence for data-driven insights and decision making."
+      }
+    ]
+  },
+  {
+    "slug": "bba",
+    "name": "Bachelor of Business Administration (BBA)",
+    "degree_level": "UG",
+    "duration": "3 years",
+    "total_fees": 225000,
+    "semester_fee": 18750,
+    "registration_fee": 2500,
+    "eligibility": {
+      "min_qualification": "12th pass (any stream)",
+      "min_percentage": 45
+    },
+    "description": "The BBA programme provides a comprehensive foundation in business management, preparing students for leadership roles in diverse industries. The curriculum integrates theoretical knowledge with practical business applications through case studies, simulations, and industry projects. Students develop critical thinking, analytical, and decision-making skills essential for modern business professionals.",
+    "curriculum_highlights": [
+      "Principles of Management & Organization Behavior",
+      "Business Economics & Microeconomics",
+      "Financial Accounting & Management Accounting",
+      "Marketing Management & Consumer Behavior",
+      "Business Communication & Soft Skills",
+      "Business Law & Corporate Governance"
+    ],
+    "placement_stats": {
+      "avg_package": "5.8 LPA",
+      "highest_package": "15 LPA",
+      "top_recruiters": [
+        "ICICI Bank",
+        "Axis Bank",
+        "Flipkart",
+        "Amazon",
+        "Reliance Industries"
+      ]
+    },
+    "accreditation": "NAAC A+ Accredited, AICTE Approved",
+    "specialisations": [
+      {
+        "name": "Finance",
+        "description": "Focus on financial management, investment analysis, and banking operations to develop expertise in corporate finance and financial planning."
+      },
+      {
+        "name": "Marketing",
+        "description": "Specialize in marketing strategies, brand management, and consumer research to build expertise in modern marketing and customer engagement."
+      },
+      {
+        "name": "Digital Marketing",
+        "description": "Master digital marketing strategies, social media management, SEO, and analytics for success in the digital business landscape."
+      },
+      {
+        "name": "Supply Chain",
+        "description": "Learn supply chain management, logistics, inventory management, and operations to optimize business processes and reduce costs."
+      }
+    ]
+  },
+  {
+    "slug": "bca",
+    "name": "Bachelor of Computer Applications (BCA)",
+    "degree_level": "UG",
+    "duration": "3 years",
+    "total_fees": 210000,
+    "semester_fee": 17500,
+    "registration_fee": 2500,
+    "eligibility": {
+      "min_qualification": "12th pass with Mathematics",
+      "min_percentage": 50
+    },
+    "description": "The BCA programme offers comprehensive training in computer applications, programming, and software development. Students gain hands-on experience with modern programming languages, databases, and development frameworks. The programme emphasizes practical skills alongside theoretical knowledge to prepare students for IT industry careers.",
+    "curriculum_highlights": [
+      "C, C++, and Java Programming",
+      "Data Structures & Algorithms",
+      "Database Design & Management",
+      "Web Development & Frontend Technologies",
+      "Software Engineering Fundamentals",
+      "Network Administration & Operating Systems"
+    ],
+    "placement_stats": {
+      "avg_package": "4.5 LPA",
+      "highest_package": "12 LPA",
+      "top_recruiters": [
+        "TCS",
+        "Cognizant",
+        "Capgemini",
+        "Tech Mahindra",
+        "Accenture"
+      ]
+    },
+    "accreditation": "NAAC A Accredited, AICTE Approved",
+    "specialisations": [
+      {
+        "name": "Software Development",
+        "description": "Develop expertise in full-stack development, software architecture, and development methodologies for building enterprise applications."
+      },
+      {
+        "name": "Web Technologies",
+        "description": "Specialize in frontend and backend web development, responsive design, and modern web frameworks for creating dynamic web applications."
+      },
+      {
+        "name": "Data Analytics",
+        "description": "Focus on data processing, visualization, and analytics to extract meaningful insights from large datasets using modern tools and technologies."
+      }
+    ]
+  },
+  {
+    "slug": "mcom",
+    "name": "Master of Commerce (M.Com)",
+    "degree_level": "PG",
+    "duration": "2 years",
+    "total_fees": 320000,
+    "semester_fee": 40000,
+    "registration_fee": 2500,
+    "eligibility": {
+      "min_qualification": "Bachelor's degree with Commerce as a subject",
+      "min_percentage": 50
+    },
+    "description": "The M.Com programme provides advanced education in commerce, accounting, and financial management. Students develop expertise in financial reporting, taxation, auditing, and business finance. The programme combines academic rigor with practical training through case studies, seminars, and interaction with finance professionals.",
+    "curriculum_highlights": [
+      "Advanced Financial Accounting & Reporting",
+      "Management Accounting & Cost Analysis",
+      "Corporate Taxation & Tax Planning",
+      "Auditing & Internal Control",
+      "International Business Finance",
+      "Research Methods & Academic Writing"
+    ],
+    "placement_stats": {
+      "avg_package": "8.5 LPA",
+      "highest_package": "18 LPA",
+      "top_recruiters": [
+        "Big Four (Deloitte, EY, KPMG, PwC)",
+        "Grant Thornton",
+        "BDO",
+        "Chartered Bank",
+        "Insurance Regulatory Authority"
+      ]
+    },
+    "accreditation": "NAAC A+ Accredited, UGC Approved",
+    "specialisations": [
+      {
+        "name": "Accounting & Finance",
+        "description": "Specialize in financial accounting, management accounting, and financial analysis to prepare for professional accounting roles and certifications."
+      },
+      {
+        "name": "Banking & Insurance",
+        "description": "Focus on banking operations, insurance principles, risk management, and financial services to build expertise in the banking and insurance sector."
+      }
+    ]
+  },
+  {
+    "slug": "ma",
+    "name": "Master of Arts (MA)",
+    "degree_level": "PG",
+    "duration": "2 years",
+    "total_fees": 280000,
+    "semester_fee": 35000,
+    "registration_fee": 2500,
+    "eligibility": {
+      "min_qualification": "Bachelor's degree in relevant discipline",
+      "min_percentage": 50
+    },
+    "description": "The MA programme offers advanced studies in humanities and social sciences. Students engage in rigorous academic inquiry, research methodology, and critical analysis across various disciplines. The programme develops expertise in specialized areas while fostering analytical thinking and scholarly excellence.",
+    "curriculum_highlights": [
+      "Research Methodology & Academic Writing",
+      "Comparative Literature & Cultural Studies",
+      "Historical Analysis & Critical Theory",
+      "Applied Psychology & Social Research",
+      "Economics & Policy Analysis",
+      "Seminars & Thesis Development"
+    ],
+    "placement_stats": {
+      "avg_package": "6.2 LPA",
+      "highest_package": "14 LPA",
+      "top_recruiters": [
+        "Ministry of Education",
+        "ICSSR",
+        "CSDS",
+        "Oxford University Press",
+        "British Council"
+      ]
+    },
+    "accreditation": "NAAC A+ Accredited, UGC Approved",
+    "specialisations": [
+      {
+        "name": "English",
+        "description": "Master English literature, linguistics, and critical theory to develop expertise in literary analysis, creative writing, and academic research."
+      },
+      {
+        "name": "Psychology",
+        "description": "Specialize in clinical psychology, organizational psychology, and research methods to build expertise in understanding human behavior and mental processes."
+      },
+      {
+        "name": "Economics",
+        "description": "Focus on economic theory, microeconomics, macroeconomics, and policy analysis for expertise in economic research and analysis."
+      },
+      {
+        "name": "Political Science",
+        "description": "Study political theory, comparative politics, and international relations to develop expertise in political systems and governance."
+      }
+    ]
+  }
+]

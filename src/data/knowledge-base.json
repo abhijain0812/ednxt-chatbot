@@ -1,0 +1,104 @@
+{
+  "general": [
+    {
+      "question": "Is the university UGC approved and recognized?",
+      "answer": "Yes, our university is fully UGC (University Grants Commission) approved and recognized under the UGC Act, 1956. All our programmes are registered with the UGC and adhere to the highest standards of academic excellence. You can verify our university's recognition on the official UGC website."
+    },
+    {
+      "question": "What is the NAAC accreditation status of the university?",
+      "answer": "Our university holds NAAC (National Assessment and Accreditation Council) accreditation with an excellent grade. This demonstrates our commitment to quality education and continuous improvement in academic standards. The accreditation is regularly reviewed and updated to maintain our position as a leading educational institution."
+    },
+    {
+      "question": "Are online degrees equivalent to regular on-campus degrees?",
+      "answer": "Yes, our online degrees are completely equivalent to on-campus degrees. Both formats follow the same curriculum, assessment standards, and are awarded the same degree certificate. The only difference is the mode of delivery - online students study from their location while on-campus students attend physical classes at our campus."
+    },
+    {
+      "question": "What are the class timings and schedule for online programmes?",
+      "answer": "Our online programmes offer flexible scheduling with classes available during weekday evenings (6:30 PM - 9:30 PM IST) and weekend slots (Saturday-Sunday, 10:00 AM - 1:00 PM IST). Students can choose their preferred timings and can also access recorded lectures if they miss any live session. The schedule is designed to accommodate working professionals and students."
+    },
+    {
+      "question": "How many hours per week do I need to study?",
+      "answer": "For a full-time online programme, we recommend approximately 20-25 hours per week including live classes, assignments, projects, and self-study. Part-time students can adjust their pace accordingly. The exact requirement may vary based on the programme and your prior background. We provide detailed time management guidelines during orientation."
+    }
+  ],
+  "admissions": [
+    {
+      "question": "What documents do I need to submit for admission?",
+      "answer": "You'll need to submit your 10th and 12th mark sheets, bachelor's degree certificate, identity proof (Aadhar/Passport), and a recent passport-size photograph. For PG programmes, you additionally need your bachelor's degree transcript and any relevant work experience certificates. All documents should be attested copies, and we'll verify originals during the admission process."
+    },
+    {
+      "question": "Is an entrance examination required for admission?",
+      "answer": "Most of our undergraduate programmes do not require a formal entrance exam - admission is based on merit. However, for postgraduate programmes like MBA and MCA, we conduct an entrance test to assess aptitude and subject knowledge. We also accept scores from national entrance examinations like CAT, MAT, XAT for MBA and GATE for MCA if you have taken them."
+    },
+    {
+      "question": "What is the application deadline for admission?",
+      "answer": "We have rolling admissions throughout the year with multiple intake sessions. The primary intake cycles are January, April, July, and October. However, admissions remain open subject to seat availability. We recommend applying at least 2-3 weeks before your preferred intake month to allow time for document verification and registration."
+    },
+    {
+      "question": "Can international students enroll in your programmes?",
+      "answer": "Yes, international students are welcome to enroll in our online programmes. You'll need to submit your educational documents with English translation certificates, valid passport copy, and if applicable, your visa details. International students pay slightly higher fees and should note that all classes are conducted in English to ensure accessibility for our global student community."
+    },
+    {
+      "question": "Is there an age limit for admission?",
+      "answer": "There is no upper age limit for admission to any of our programmes. We welcome mature students and working professionals looking to enhance their qualifications. The minimum age requirement is 18 years at the time of admission. We believe in lifelong learning and encourage students of all ages to pursue their educational goals with us."
+    }
+  ],
+  "fees": [
+    {
+      "question": "Do you offer EMI options for fee payment?",
+      "answer": "Yes, we offer flexible EMI (Equated Monthly Installment) options for both undergraduate and postgraduate programmes. You can spread the total fees across 4, 6, or 12 monthly installments without any additional interest charges. EMI facilities are available through our tie-up with NBFC partners, and the application process is quick and hassle-free with minimal documentation."
+    },
+    {
+      "question": "Are scholarships available for deserving students?",
+      "answer": "Yes, we offer merit-based and need-based scholarships to eligible students. Merit scholarships are awarded based on academic performance in previous qualifications, typically ranging from 10% to 50% fee waiver. Need-based scholarships are available for economically disadvantaged students. Additionally, we have special scholarships for working professionals and women students seeking higher education."
+    },
+    {
+      "question": "What is the refund policy if I withdraw from the programme?",
+      "answer": "Our refund policy is student-friendly with provisions for partial refunds depending on the withdrawal timing. If you withdraw within 7 days of enrollment, you'll receive a full refund. Withdrawals within 30 days qualify for 75% refund, within 60 days for 50% refund. After 60 days, refunds are limited but administrative charges are minimized to support students' financial situations."
+    },
+    {
+      "question": "What payment modes are accepted for fees?",
+      "answer": "We accept multiple payment modes for your convenience including bank transfers, credit/debit cards, net banking, UPI, and cheques. You can make payments through our secure online portal using any of these methods. For international students, we also accept payments through wire transfers and international payment gateways to accommodate various payment preferences."
+    },
+    {
+      "question": "Is there a late fee charge if I miss the payment deadline?",
+      "answer": "We charge a minimal late fee of Rs. 500 per semester if payment is made after the stipulated deadline. However, we understand that students may face temporary financial constraints. If you anticipate delay in payment, we recommend reaching out to our admissions team to request a brief extension, which is usually granted without additional charges if communicated in advance."
+    }
+  ],
+  "placements": [
+    {
+      "question": "Does the university provide placement assistance?",
+      "answer": "Yes, our dedicated Placement Cell provides comprehensive placement assistance to all students. We conduct resume building workshops, interview preparation sessions, and mock interviews to prepare students for job interviews. Our cell maintains connections with 500+ recruiting organizations across various sectors and actively facilitates campus recruitment drives."
+    },
+    {
+      "question": "Is placement guaranteed for all graduates?",
+      "answer": "While we strive to provide placement opportunities to all eligible students, we cannot guarantee 100% placement as job outcomes depend on individual performance, market conditions, and industry demand. Our placement statistics show that 92% of our graduates secure employment within 3-6 months of graduation. We support students with career counseling and job opportunities throughout their professional journey."
+    },
+    {
+      "question": "Does the university offer internship support?",
+      "answer": "Yes, internship is an integral part of our curriculum, and we provide comprehensive internship support. Our Placement Cell assists students in identifying internship opportunities with leading companies across sectors. We also offer virtual internship programs for online students. Internships are typically 4-6 weeks long and provide valuable industry experience that enhances employability."
+    },
+    {
+      "question": "What support does the alumni network provide?",
+      "answer": "Our vibrant alumni network of over 50,000 professionals across the globe actively supports current students through mentoring, networking events, and job opportunities. Alumni regularly return to conduct workshops and seminars sharing industry insights. The alumni portal facilitates connections between current students and alumni, opening doors for internships, placements, and professional growth opportunities."
+    }
+  ],
+  "learning": [
+    {
+      "question": "What LMS (Learning Management System) platform is used for online classes?",
+      "answer": "We use a state-of-the-art learning management system that provides a seamless learning experience. The platform supports live interactive classes, recorded lecture access, assignment submissions, discussion forums, and grade tracking. Students can access the LMS from any device with internet connectivity 24/7. Technical support is available to ensure smooth learning for all students."
+    },
+    {
+      "question": "Can I attend live classes or are all classes recorded?",
+      "answer": "We offer both options. All classes are conducted live with interaction between instructors and students, allowing real-time doubt clarification and discussion. Additionally, all live sessions are recorded and made available within 24 hours in the LMS. This allows students to review content at their convenience while also ensuring active participation in live sessions."
+    },
+    {
+      "question": "What is the exam pattern and how are assessments conducted?",
+      "answer": "Our assessment pattern includes continuous evaluation through assignments, quizzes, projects, and presentations along with end-semester examinations. End-semester exams are typically conducted online through a secure proctored examination platform. The grading is based on overall performance throughout the semester. Some programmes may include practical examinations or viva-voce as per curricular requirements."
+    },
+    {
+      "question": "What does the degree certificate look like and how is it awarded?",
+      "answer": "Our degree certificates are issued on official university letterhead and are identical in appearance and recognition to those of on-campus students. The certificate mentions the degree, specialization (if applicable), and date of award. Certificates are typically issued within 2-3 weeks after final results are declared. Digital certificates are available immediately, and physical certificates are sent via registered post to your registered address."
+    }
+  ]
+}
